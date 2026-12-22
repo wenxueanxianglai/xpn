@@ -3,7 +3,7 @@ name = "xpn"
 version = "4.0.0"
 edition = "2021"
 description = "Offline package manager for C++ and ROS artifacts"
-license-file = "LICENSE"
+license = "MIT OR Apache-2.0"
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
@@ -30,6 +30,7 @@ depends = "libc6, libgcc-s1"
 extended-description = "Build, bundle, install, upgrade, and roll back offline C++ and ROS packages."
 assets = [
     ["target/release/xpn", "usr/bin/xpn", "755"],
-    ["LICENSE", "usr/share/doc/xpn/LICENSE", "644"],
+    ["LICENSE-MIT", "usr/share/doc/xpn/LICENSE-MIT", "644"],
+    ["LICENSE-APACHE", "usr/share/doc/xpn/LICENSE-APACHE", "644"],
     ["THIRD_PARTY_NOTICES", "usr/share/doc/xpn/THIRD_PARTY_NOTICES", "644"],
 ]
