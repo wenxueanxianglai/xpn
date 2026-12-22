@@ -1,0 +1,12 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "build",
+  "effective": false,
+  "in": null,
+  "in_project": [],
+  "jobs": null,
+  "mode": "auto",
+  "out": null,
+  "workdir": null
+}

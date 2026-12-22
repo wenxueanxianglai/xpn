@@ -1,0 +1,14 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "pack",
+  "effective": false,
+  "arch": "host",
+  "in": null,
+  "in_build_pointer": null,
+  "in_project": [],
+  "in_stage": null,
+  "mode": "auto",
+  "out": null,
+  "stage_source": "auto"
+}

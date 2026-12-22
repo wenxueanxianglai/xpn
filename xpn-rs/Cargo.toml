@@ -1,0 +1,35 @@
+[package]
+name = "xpn"
+version = "4.0.0"
+edition = "2021"
+description = "Offline package manager for C++ and ROS artifacts"
+license-file = "LICENSE"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+walkdir = "2"
+tempfile = "3"
+regex = "1"
+libc = "0.2"
+
+[profile.release]
+# O3-02：保留符号表以便 release backtrace 定位 XPN 模块；不附加完整 DWARF 以控制体积（权衡见任务 012 报告）。
+strip = "none"
+debug = 0
+lto = true
+
+[package.metadata.deb]
+maintainer = "xpn developers <xpn@localhost.localdomain>"
+section = "utils"
+priority = "optional"
+depends = "libc6, libgcc-s1"
+extended-description = "Build, bundle, install, upgrade, and roll back offline C++ and ROS packages."
+assets = [
+    ["target/release/xpn", "usr/bin/xpn", "755"],
+    ["LICENSE", "usr/share/doc/xpn/LICENSE", "644"],
+    ["THIRD_PARTY_NOTICES", "usr/share/doc/xpn/THIRD_PARTY_NOTICES", "644"],
+]

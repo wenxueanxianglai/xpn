@@ -1,0 +1,9 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "install",
+  "effective": false,
+  "in": null,
+  "media": null,
+  "target": null
+}

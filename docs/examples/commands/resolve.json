@@ -1,0 +1,10 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "resolve",
+  "effective": false,
+  "in": null,
+  "in_index_pointer": null,
+  "out": null,
+  "target": []
+}

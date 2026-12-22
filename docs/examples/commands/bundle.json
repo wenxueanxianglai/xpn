@@ -1,0 +1,11 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "bundle",
+  "effective": false,
+  "in": null,
+  "in_profile": null,
+  "in_resolve_pointer": null,
+  "out": null,
+  "profile_mode": "auto"
+}

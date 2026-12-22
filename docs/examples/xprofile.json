@@ -1,0 +1,18 @@
+{
+  "spec": "xpn/4",
+  "type": "profile",
+  "name": "xpn",
+  "rootdir": "/opt/xpn",
+  "default_strategy": "tar",
+  "prefix_map": {
+    "shared_library": "{rootdir}",
+    "static_library": "{rootdir}",
+    "executable": "{rootdir}",
+    "ros": "{rootdir}",
+    "resource": "{rootdir}",
+    "meta": "{rootdir}"
+  },
+  "hooks": {
+    "timeout_seconds": 60
+  }
+}

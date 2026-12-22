@@ -1,0 +1,18 @@
+{
+  "spec": "xpn/4",
+  "type": "command",
+  "command": "index",
+  "effective": false,
+  "allow_external_deps": false,
+  "in": null,
+  "in_env_dir": null,
+  "in_pack_pointer": [],
+  "in_repo": [],
+  "mode": "auto",
+  "no_release": false,
+  "out": null,
+  "release_codename": null,
+  "release_name": null,
+  "release_version": null,
+  "source_id": null
+}

@@ -1,0 +1,54 @@
+{
+  "$comment": "NOT_SPECIFIED_BY_DESIGN: 每个命令的扁平参数集合未在 DATA/IF 中以可机读形式定义；本 Schema 只约束信封与 26 个叶子命令名，参数名按 CLI 长参数去 -- 后一致由运行时校验。",
+  "$id": "https://xpn.local/schema/command.v4.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "command": {
+      "enum": [
+        "create",
+        "bump",
+        "build",
+        "pack",
+        "index",
+        "resolve",
+        "contract",
+        "bundle",
+        "verify",
+        "check",
+        "plan",
+        "stage",
+        "strategy",
+        "install",
+        "apply",
+        "deploy",
+        "remove",
+        "undo",
+        "list",
+        "show",
+        "graph",
+        "unbundle",
+        "unpack",
+        "history list",
+        "history show",
+        "history diff"
+      ]
+    },
+    "effective": {
+      "type": "boolean"
+    },
+    "spec": {
+      "const": "xpn/4"
+    },
+    "type": {
+      "const": "command"
+    }
+  },
+  "required": [
+    "spec",
+    "type",
+    "command"
+  ],
+  "title": "command JSON input",
+  "type": "object"
+}
